@@ -3,54 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hotel-prisovervågning</title>
+<title>Azure Hotels · Markedsovervågning</title>
+<link rel="icon" href="assets/azure-hotels-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#1b1f24;--mute:#6a737d;--line:#e3e6ea;--over:#c0392b;--under:#1e7f4f;--par:#6a737d;--acc:#2f5fd0;--comp:#9aa4b1}
-@media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1e24;--ink:#e8eaed;--mute:#9aa3ad;--line:#2a3038;--over:#ff6b5b;--under:#4cc38a;--acc:#7aa2ff;--comp:#5d6775}}
-*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-header{padding:20px 16px 8px;max-width:1100px;margin:auto}h1{font-size:22px;margin:0 0 4px}
+/* Farver og skrifttyper fra azurehotels.com */
+:root{--azure:#125789;--azure-dk:#0d4168;--rose:#D43C67;--coral:#EE4D4D;--bg:#f3f5f8;--card:#fff;--ink:#1c2733;--mute:#5f6b78;--line:#dfe4ea;--over:#D43C67;--under:#2e7d5b;--par:#6b7785;--acc:#125789;--comp:#a9b4c0}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 "Open Sans",Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3{font-family:"Noto Serif",Georgia,serif;font-weight:600}
+.brand{background:var(--azure);color:#fff}
+.brand>div{max-width:1100px;margin:auto;padding:22px 16px 20px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.brand img{height:54px;width:auto;display:block}
+.brand .t{border-left:1px solid rgba(255,255,255,.35);padding-left:22px}
+.brand h1{font-size:24px;margin:0 0 2px;color:#fff}
+.brand .sub{color:rgba(255,255,255,.8);font-size:13px}
 .sub{color:var(--mute);font-size:13px}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar>div{max-width:1100px;margin:auto;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.seg button{border:0;background:var(--card);color:var(--ink);padding:7px 11px;font:inherit;font-size:13px;cursor:pointer}
-.seg button.on{background:var(--acc);color:#fff}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar>div{max-width:1100px;margin:auto;padding:10px 16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.seg{display:flex;border:1px solid var(--azure)}
+.seg button{border:0;background:#fff;color:var(--azure);padding:7px 12px;font:600 13px "Open Sans",sans-serif;cursor:pointer;letter-spacing:.02em}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button.on{background:var(--azure);color:#fff}
 main{max-width:1100px;margin:auto;padding:8px 16px 40px}
-h2{font-size:17px;margin:22px 0 10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-.card h3{font-size:15px;margin:0 0 2px}.note{color:var(--mute);font-size:12px;margin-bottom:10px}
-.row{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
-.kpi .v{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums}.kpi .l{font-size:12px;color:var(--mute)}
-.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;color:#fff}
+h2{font-size:20px;margin:26px 0 12px;color:var(--azure);border-bottom:2px solid var(--azure);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--azure);border-radius:2px;padding:16px;box-shadow:0 2px 8px 2px rgba(0,0,0,.04)}
+.card h3{font-size:16px;margin:0 0 2px}.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{color:var(--azure);text-decoration:underline}
+.note{color:var(--mute);font-size:12px;margin-bottom:10px}
+.row{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap}
+.kpi .v{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--azure)}.kpi .l{font-size:12px;color:var(--mute)}
+.badge{display:inline-block;padding:3px 10px;border-radius:2px;font-size:12px;font-weight:700;color:#fff;letter-spacing:.02em}
 .b-over{background:var(--over)}.b-under{background:var(--under)}.b-par{background:var(--par)}.b-na{background:var(--comp)}
 .meta{font-size:13px;color:var(--mute);margin-top:8px}.meta b{color:var(--ink);font-weight:600}
-.cap{height:6px;border-radius:3px;background:var(--line);margin-top:4px;overflow:hidden}.cap>i{display:block;height:100%;background:var(--acc)}
-details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:var(--acc)}
+.cap{height:6px;background:var(--line);margin-top:4px;overflow:hidden}.cap>i{display:block;height:100%;background:var(--azure)}
+details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:var(--azure);font-weight:600}
 table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}td,th{padding:4px 2px;border-bottom:1px solid var(--line);text-align:left}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 svg.spark{width:100%;height:46px;margin-top:8px}
 .legend{font-size:11px;color:var(--mute)}.legend i{display:inline-block;width:10px;height:2px;vertical-align:middle;margin:0 4px 0 8px}
-footer{max-width:1100px;margin:auto;padding:0 16px 30px;color:var(--mute);font-size:12px}
-a{color:var(--acc)}
+footer{background:var(--azure-dk);color:rgba(255,255,255,.8);font-size:12px}
+footer>div{max-width:1100px;margin:auto;padding:18px 16px 26px}
+footer b,footer i{color:#fff}
+a{color:var(--azure)}footer a{color:#fff}
+.seg button{white-space:nowrap}
+@media (max-width:600px){
+ .brand>div{gap:10px;padding:14px 16px}.brand img{height:38px}
+ .brand .t{border:0;padding:0}.brand h1{font-size:19px}
+ .bar>div{flex-wrap:nowrap;overflow-x:auto}.bar .sub{display:none}.seg button{padding:7px 9px}
+}
 </style>
 </head>
 <body>
-<header>
-  <h1>Hotel-prisovervågning</h1>
-  <div class="sub">Laveste pris for 1 nat, 2 voksne, sammenlignet med de nærmeste lignende hoteller. <span id="stamp"></span></div>
-</header>
+<header class="brand"><div>
+  <a href="https://azurehotels.com/" target="_blank" rel="noopener"><img src="assets/azure-hotels-logo-white.png" alt="Azure Hotels"></a>
+  <div class="t">
+    <h1>Markedsovervågning · værelsespriser</h1>
+    <div class="sub">Laveste pris for 1 nat, 2 voksne, sammenlignet med de nærmeste lignende hoteller. <span id="stamp"></span></div>
+  </div>
+</div></header>
 <div class="bar"><div>
   <span class="sub">Ankomst om</span>
   <div class="seg" id="offs"></div>
 </div></div>
 <main id="app">Indlæser …</main>
-<footer>
+<footer><div>
   <p><b>Sådan læses siden.</b> <i>Over</i>/<i>under</i>: hotellets laveste pris mod medianen for konkurrenterne. Inden for ±5 % kaldes det <i>på niveau</i>.
   <i>Ledig kapacitet</i> er en tilnærmelse: den viser hvor mange af konkurrenterne der stadig sælger værelser på datoen via bookingsiderne. Det er ikke hotellernes egen belægningsprocent.
   Hvis et hotel ikke har nogen priser på nogen dato, vises det som <i>ingen prisdata</i> og ikke som udsolgt.</p>
-  <p>Kilde: Xotelo (priser fra TripAdvisors bookingpartnere). Data opdateres dagligt af GitHub Actions.</p>
-</footer>
+  <p>Uafhængig analyse udarbejdet til Azure Hotels. Ikke en officiel Azure Hotels-side. Kilde: Xotelo (priser fra TripAdvisors bookingpartnere). Data opdateres dagligt af GitHub Actions.</p>
+</div></footer>
 <script>
 const $=s=>document.querySelector(s), fmt=n=>n==null?'–':Math.round(n).toLocaleString('da-DK')+' €';
 const med=a=>{const s=a.filter(x=>x>0).sort((x,y)=>x-y),m=s.length>>1;return s.length?(s.length%2?s[m]:(s[m-1]+s[m])/2):null};

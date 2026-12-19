@@ -1,0 +1,819 @@
+{
+ "built": "2026-12-19T11:55:02.298Z",
+ "hotels": {
+  "radisson-hh": {
+   "id": "radisson-hh",
+   "city": "hamburg",
+   "name": "Radisson Blu Hotel, Hamburg",
+   "key": "g187331-d201233",
+   "note": "Købt 2007, solgt til Invesco 2009, købt tilbage 2015",
+   "lat": 53.561558,
+   "lon": 9.987449,
+   "rating": 4.2,
+   "reviews": 3792,
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d201233-Reviews-Radisson_Blu_Hotel_Hamburg-Hamburg.html",
+   "comps": [
+    {
+     "key": "g187331-d201189",
+     "name": "Grand Elysee Hotel",
+     "type": "Hotel",
+     "lat": 53.563046,
+     "lon": 9.990521,
+     "rating": 4.6,
+     "reviews": 4495,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d201189-Reviews-Grand_Elysee_Hotel-Hamburg.html",
+     "km": 0.26
+    },
+    {
+     "key": "g187331-d629357",
+     "name": "Hotel Wagner im Dammtorpalais",
+     "type": "Hotel",
+     "lat": 53.564014,
+     "lon": 9.98718,
+     "rating": 4.1,
+     "reviews": 159,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d629357-Reviews-Hotel_Wagner_im_Dammtorpalais-Hamburg.html",
+     "km": 0.27
+    },
+    {
+     "key": "g187331-d199600",
+     "name": "Baseler Hof",
+     "type": "Hotel",
+     "lat": 53.557644,
+     "lon": 9.991451,
+     "rating": 4.2,
+     "reviews": 530,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d199600-Reviews-Baseler_Hof-Hamburg.html",
+     "km": 0.51
+    },
+    {
+     "key": "g187331-d231145",
+     "name": "Hotel Vorbach Hamburg",
+     "type": "Hotel",
+     "lat": 53.566166,
+     "lon": 9.987833,
+     "rating": 3.9,
+     "reviews": 223,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d231145-Reviews-Hotel_Vorbach_Hamburg-Hamburg.html",
+     "km": 0.51
+    },
+    {
+     "key": "g187331-d232621",
+     "name": "SIDE Design Hotel Hamburg",
+     "type": "Hotel",
+     "lat": 53.556694,
+     "lon": 9.986829,
+     "rating": 4.4,
+     "reviews": 3229,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d232621-Reviews-SIDE_Design_Hotel_Hamburg-Hamburg.html",
+     "km": 0.54
+    },
+    {
+     "key": "g187331-d2192546",
+     "name": "Scandic Hamburg Emporio",
+     "type": "Hotel",
+     "lat": 53.55596,
+     "lon": 9.982367,
+     "rating": 4.5,
+     "reviews": 3427,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d2192546-Reviews-Scandic_Hamburg_Emporio-Hamburg.html",
+     "km": 0.71
+    },
+    {
+     "key": "g187331-d194643",
+     "name": "Fairmont Hotel Vier Jahreszeiten",
+     "type": "Hotel",
+     "lat": 53.55553,
+     "lon": 9.991672,
+     "rating": 4.7,
+     "reviews": 2282,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d194643-Reviews-Fairmont_Hotel_Vier_Jahreszeiten-Hamburg.html",
+     "km": 0.73
+    },
+    {
+     "key": "g187331-d199573",
+     "name": "Hamburg Marriott Hotel",
+     "type": "Hotel",
+     "lat": 53.554558,
+     "lon": 9.987275,
+     "rating": 4,
+     "reviews": 1501,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d199573-Reviews-Hamburg_Marriott_Hotel-Hamburg.html",
+     "km": 0.78
+    }
+   ]
+  },
+  "elb-residence": {
+   "id": "elb-residence",
+   "city": "hamburg",
+   "name": "Hotel Elb Residence (nu HI Hotel International Hamburg)",
+   "key": "g187331-d266703",
+   "lat": 53.5421,
+   "lon": 10.0279,
+   "note": "Samme adresse: Billwerder Neuer Deich 14",
+   "rating": null,
+   "reviews": null,
+   "url": null,
+   "comps": [
+    {
+     "key": "g187331-d202423",
+     "name": "Mercure Hotel Hamburg City",
+     "type": "Hotel",
+     "lat": 53.545345,
+     "lon": 10.01835,
+     "rating": 4,
+     "reviews": 1070,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d202423-Reviews-Mercure_Hotel_Hamburg_City-Hamburg.html",
+     "km": 0.73
+    },
+    {
+     "key": "g187331-d12218211",
+     "name": "Innside Hamburg Hafen",
+     "type": "Hotel",
+     "lat": 53.54536,
+     "lon": 10.015331,
+     "rating": 4.1,
+     "reviews": 1047,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d12218211-Reviews-Innside_Hamburg_Hafen-Hamburg.html",
+     "km": 0.91
+    },
+    {
+     "key": "g187331-d201170",
+     "name": "Hotel Ambassador Hamburg",
+     "type": "Hotel",
+     "lat": 53.55102,
+     "lon": 10.026583,
+     "rating": 3.5,
+     "reviews": 296,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d201170-Reviews-Hotel_Ambassador_Hamburg-Hamburg.html",
+     "km": 1
+    },
+    {
+     "key": "g187331-d5983829",
+     "name": "Prize By Radisson, Hamburg City",
+     "type": "Hotel",
+     "lat": 53.545853,
+     "lon": 10.014014,
+     "rating": 4.1,
+     "reviews": 1969,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d5983829-Reviews-Prize_By_Radisson_Hamburg_City-Hamburg.html",
+     "km": 1.01
+    },
+    {
+     "key": "g187331-d1014579",
+     "name": "Superbude Hamburg St. Georg",
+     "type": "Hotel",
+     "lat": 53.550507,
+     "lon": 10.021809,
+     "rating": 4.4,
+     "reviews": 457,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d1014579-Reviews-Superbude_Hamburg_St_Georg-Hamburg.html",
+     "km": 1.02
+    },
+    {
+     "key": "g187331-d12430755",
+     "name": "Hampton by Hilton Hamburg City Centre",
+     "type": "Hotel",
+     "lat": 53.548244,
+     "lon": 10.015485,
+     "rating": 4,
+     "reviews": 562,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d12430755-Reviews-Hampton_by_Hilton_Hamburg_City_Centre-Hamburg.html",
+     "km": 1.07
+    },
+    {
+     "key": "g187331-d8260111",
+     "name": "HYPERION Hotel Hamburg",
+     "type": "Hotel",
+     "lat": 53.547848,
+     "lon": 10.014514,
+     "rating": 4.3,
+     "reviews": 1456,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d8260111-Reviews-HYPERION_Hotel_Hamburg-Hamburg.html",
+     "km": 1.09
+    },
+    {
+     "key": "g187331-d10732291",
+     "name": "B&b Hotel Hamburg City-ost",
+     "type": "Hotel",
+     "lat": 53.552296,
+     "lon": 10.028662,
+     "rating": 4,
+     "reviews": 259,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d10732291-Reviews-B_b_Hotel_Hamburg_City_ost-Hamburg.html",
+     "km": 1.13
+    }
+   ]
+  },
+  "hyatt-mz": {
+   "id": "hyatt-mz",
+   "city": "mainz",
+   "name": "Hyatt Regency Mainz",
+   "key": "g187393-d199255",
+   "lat": 49.996815,
+   "lon": 8.281047,
+   "rating": 4.5,
+   "reviews": 2320,
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d199255-Reviews-Hyatt_Regency_Mainz-Mainz_Rhineland_Palatinate.html",
+   "comps": [
+    {
+     "key": "g187393-d201693",
+     "name": "Ibis Mainz City",
+     "type": "Hotel",
+     "lat": 49.994606,
+     "lon": 8.280169,
+     "rating": 4,
+     "reviews": 101,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d201693-Reviews-Ibis_Mainz_City-Mainz_Rhineland_Palatinate.html",
+     "km": 0.25
+    },
+    {
+     "key": "g187393-d1070851",
+     "name": "Hotel Schwan Mainz",
+     "type": "Hotel",
+     "lat": 49.999664,
+     "lon": 8.275938,
+     "rating": 3.3,
+     "reviews": 66,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d1070851-Reviews-Hotel_Schwan_Mainz-Mainz_Rhineland_Palatinate.html",
+     "km": 0.48
+    },
+    {
+     "key": "g187393-d529323",
+     "name": "Hof Ehrenfels",
+     "type": "Hotel",
+     "lat": 49.99786,
+     "lon": 8.27423,
+     "rating": 3.9,
+     "reviews": 94,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d529323-Reviews-Hof_Ehrenfels-Mainz_Rhineland_Palatinate.html",
+     "km": 0.5
+    },
+    {
+     "key": "g187393-d543482",
+     "name": "Favorite Parkhotel",
+     "type": "Hotel",
+     "lat": 49.9898,
+     "lon": 8.289147,
+     "rating": 3.6,
+     "reviews": 328,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d543482-Reviews-Favorite_Parkhotel-Mainz_Rhineland_Palatinate.html",
+     "km": 0.97
+    },
+    {
+     "key": "g187393-d249273",
+     "name": "Hotel Am Stiftswingert",
+     "type": "Hotel",
+     "lat": 49.98799,
+     "lon": 8.28007,
+     "rating": 3.4,
+     "reviews": 67,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d249273-Reviews-Hotel_Am_Stiftswingert-Mainz_Rhineland_Palatinate.html",
+     "km": 0.98
+    },
+    {
+     "key": "g187393-d28043397",
+     "name": "Brunfels Hotel",
+     "type": "Hotel",
+     "lat": 49.99836,
+     "lon": 8.266722,
+     "rating": 4.7,
+     "reviews": 86,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d28043397-Reviews-Brunfels_Hotel-Mainz_Rhineland_Palatinate.html",
+     "km": 1.04
+    },
+    {
+     "key": "g187393-d625381",
+     "name": "City Hotel Neubrunnenhof",
+     "type": "Hotel",
+     "lat": 50.00168,
+     "lon": 8.26598,
+     "rating": 3,
+     "reviews": 81,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d625381-Reviews-City_Hotel_Neubrunnenhof-Mainz_Rhineland_Palatinate.html",
+     "km": 1.21
+    },
+    {
+     "key": "g187393-d233937",
+     "name": "Leonardo Hotel Mainz",
+     "type": "Hotel",
+     "lat": 49.996487,
+     "lon": 8.262586,
+     "rating": 3.9,
+     "reviews": 970,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d233937-Reviews-Leonardo_Hotel_Mainz-Mainz_Rhineland_Palatinate.html",
+     "km": 1.32
+    }
+   ]
+  },
+  "hilton-mz": {
+   "id": "hilton-mz",
+   "city": "mainz",
+   "name": "Hilton Mainz",
+   "key": "g187393-d199253",
+   "lat": 50.0031,
+   "lon": 8.275143,
+   "rating": 3.9,
+   "reviews": 1774,
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d199253-Reviews-Hilton_Mainz-Mainz_Rhineland_Palatinate.html",
+   "comps": [
+    {
+     "key": "g187393-d1070851",
+     "name": "Hotel Schwan Mainz",
+     "type": "Hotel",
+     "lat": 49.999664,
+     "lon": 8.275938,
+     "rating": 3.3,
+     "reviews": 66,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d1070851-Reviews-Hotel_Schwan_Mainz-Mainz_Rhineland_Palatinate.html",
+     "km": 0.39
+    },
+    {
+     "key": "g187393-d529323",
+     "name": "Hof Ehrenfels",
+     "type": "Hotel",
+     "lat": 49.99786,
+     "lon": 8.27423,
+     "rating": 3.9,
+     "reviews": 94,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d529323-Reviews-Hof_Ehrenfels-Mainz_Rhineland_Palatinate.html",
+     "km": 0.59
+    },
+    {
+     "key": "g187393-d625381",
+     "name": "City Hotel Neubrunnenhof",
+     "type": "Hotel",
+     "lat": 50.00168,
+     "lon": 8.26598,
+     "rating": 3,
+     "reviews": 81,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d625381-Reviews-City_Hotel_Neubrunnenhof-Mainz_Rhineland_Palatinate.html",
+     "km": 0.67
+    },
+    {
+     "key": "g187393-d28043397",
+     "name": "Brunfels Hotel",
+     "type": "Hotel",
+     "lat": 49.99836,
+     "lon": 8.266722,
+     "rating": 4.7,
+     "reviews": 86,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d28043397-Reviews-Brunfels_Hotel-Mainz_Rhineland_Palatinate.html",
+     "km": 0.8
+    },
+    {
+     "key": "g187393-d228256",
+     "name": "Mainzer Hof Hotel",
+     "type": "Hotel",
+     "lat": 50.008984,
+     "lon": 8.268524,
+     "rating": 3,
+     "reviews": 129,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d228256-Reviews-Mainzer_Hof_Hotel-Mainz_Rhineland_Palatinate.html",
+     "km": 0.81
+    },
+    {
+     "key": "g187393-d261364",
+     "name": "Mercure Hotel Mainz City Center",
+     "type": "Hotel",
+     "lat": 50.002934,
+     "lon": 8.261314,
+     "rating": 4,
+     "reviews": 32,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d261364-Reviews-Mercure_Hotel_Mainz_City_Center-Mainz_Rhineland_Palatinate.html",
+     "km": 0.99
+    },
+    {
+     "key": "g187393-d201693",
+     "name": "Ibis Mainz City",
+     "type": "Hotel",
+     "lat": 49.994606,
+     "lon": 8.280169,
+     "rating": 4,
+     "reviews": 101,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d201693-Reviews-Ibis_Mainz_City-Mainz_Rhineland_Palatinate.html",
+     "km": 1.01
+    },
+    {
+     "key": "g187393-d249275",
+     "name": "Hotel Schottenhof",
+     "type": "Hotel",
+     "lat": 50.001984,
+     "lon": 8.260872,
+     "rating": 3.2,
+     "reviews": 93,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d249275-Reviews-Hotel_Schottenhof-Mainz_Rhineland_Palatinate.html",
+     "km": 1.03
+    }
+   ]
+  },
+  "indigo-alex": {
+   "id": "indigo-alex",
+   "city": "berlin",
+   "name": "Hotel Indigo Berlin – Alexanderplatz",
+   "key": null,
+   "lat": 52.5208,
+   "lon": 13.4158,
+   "note": "Bernhard-Weiß-Str. 5 – ingen aktuel prisside fundet; kun markedet omkring vises",
+   "rating": null,
+   "reviews": null,
+   "url": null,
+   "comps": [
+    {
+     "key": "g187323-d12891630",
+     "name": "Hotel Motel One Berlin-Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.519573,
+     "lon": 13.412422,
+     "rating": 4.3,
+     "reviews": 462,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d12891630-Reviews-Hotel_Motel_One_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.27
+    },
+    {
+     "key": "g187323-d1872968",
+     "name": "St Christopher's Hotel Berlin - Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.523693,
+     "lon": 13.416176,
+     "rating": 3.9,
+     "reviews": 1451,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d1872968-Reviews-St_Christopher_s_Hotel_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.32
+    },
+    {
+     "key": "g187323-d230550",
+     "name": "Park Inn by Radisson Berlin Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.523125,
+     "lon": 13.412766,
+     "rating": 3.7,
+     "reviews": 13003,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d230550-Reviews-Park_Inn_by_Radisson_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.33
+    },
+    {
+     "key": "g187323-d13239243",
+     "name": "B&B Hotel Berlin Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.517242,
+     "lon": 13.414511,
+     "rating": 4.1,
+     "reviews": 273,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d13239243-Reviews-B_B_Hotel_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.41
+    },
+    {
+     "key": "g187323-d17694520",
+     "name": "The Social Hub Berlin",
+     "type": "Hotel",
+     "lat": 52.516838,
+     "lon": 13.417888,
+     "rating": 4.1,
+     "reviews": 604,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d17694520-Reviews-The_Social_Hub_Berlin-Berlin.html",
+     "km": 0.46
+    },
+    {
+     "key": "g187323-d12239014",
+     "name": "Hampton by Hilton Berlin City Centre Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.524532,
+     "lon": 13.41862,
+     "rating": 4.1,
+     "reviews": 1769,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d12239014-Reviews-Hampton_by_Hilton_Berlin_City_Centre_Alexanderplatz-Berlin.html",
+     "km": 0.46
+    },
+    {
+     "key": "g187323-d662530",
+     "name": "Hotel Motel One Berlin-Hackescher Markt",
+     "type": "Hotel",
+     "lat": 52.52325,
+     "lon": 13.408593,
+     "rating": 4.3,
+     "reviews": 912,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d662530-Reviews-Hotel_Motel_One_Berlin_Hackescher_Markt-Berlin.html",
+     "km": 0.56
+    },
+    {
+     "key": "g187323-d559593",
+     "name": "Lux 11",
+     "type": "Hotel",
+     "lat": 52.52467,
+     "lon": 13.409824,
+     "rating": 3.9,
+     "reviews": 700,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d559593-Reviews-Lux_11-Berlin.html",
+     "km": 0.59
+    }
+   ]
+  },
+  "holidayinn-alex": {
+   "id": "holidayinn-alex",
+   "city": "berlin",
+   "name": "Holiday Inn Centre Alexanderplatz (nu Premier Inn Berlin Alexanderplatz)",
+   "key": "g187323-d3175711",
+   "note": "Samme adresse: Theanolte-Bähnisch-Str. 2",
+   "lat": 52.523773,
+   "lon": 13.417513,
+   "rating": 3.5,
+   "reviews": 242,
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d3175711-Reviews-Premier_Inn_Berlin_Alexanderplatz_hotel-Berlin.html",
+   "comps": [
+    {
+     "key": "g187323-d1872968",
+     "name": "St Christopher's Hotel Berlin - Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.523693,
+     "lon": 13.416176,
+     "rating": 3.9,
+     "reviews": 1451,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d1872968-Reviews-St_Christopher_s_Hotel_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.09
+    },
+    {
+     "key": "g187323-d12239014",
+     "name": "Hampton by Hilton Berlin City Centre Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.524532,
+     "lon": 13.41862,
+     "rating": 4.1,
+     "reviews": 1769,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d12239014-Reviews-Hampton_by_Hilton_Berlin_City_Centre_Alexanderplatz-Berlin.html",
+     "km": 0.11
+    },
+    {
+     "key": "g187323-d230550",
+     "name": "Park Inn by Radisson Berlin Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.523125,
+     "lon": 13.412766,
+     "rating": 3.7,
+     "reviews": 13003,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d230550-Reviews-Park_Inn_by_Radisson_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.33
+    },
+    {
+     "key": "g187323-d1776962",
+     "name": "Soho House Berlin",
+     "type": "Hotel",
+     "lat": 52.52753,
+     "lon": 13.415838,
+     "rating": 4.4,
+     "reviews": 706,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d1776962-Reviews-Soho_House_Berlin-Berlin.html",
+     "km": 0.43
+    },
+    {
+     "key": "g187323-d559593",
+     "name": "Lux 11",
+     "type": "Hotel",
+     "lat": 52.52467,
+     "lon": 13.409824,
+     "rating": 3.9,
+     "reviews": 700,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d559593-Reviews-Lux_11-Berlin.html",
+     "km": 0.53
+    },
+    {
+     "key": "g187323-d1237145",
+     "name": "Leonardo Royal Hotel Berlin Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.52722,
+     "lon": 13.42348,
+     "rating": 4.2,
+     "reviews": 2798,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d1237145-Reviews-Leonardo_Royal_Hotel_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.56
+    },
+    {
+     "key": "g187323-d12891630",
+     "name": "Hotel Motel One Berlin-Alexanderplatz",
+     "type": "Hotel",
+     "lat": 52.519573,
+     "lon": 13.412422,
+     "rating": 4.3,
+     "reviews": 462,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d12891630-Reviews-Hotel_Motel_One_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.58
+    },
+    {
+     "key": "g187323-d662530",
+     "name": "Hotel Motel One Berlin-Hackescher Markt",
+     "type": "Hotel",
+     "lat": 52.52325,
+     "lon": 13.408593,
+     "rating": 4.3,
+     "reviews": 912,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d662530-Reviews-Hotel_Motel_One_Berlin_Hackescher_Markt-Berlin.html",
+     "km": 0.61
+    }
+   ]
+  },
+  "one80": {
+   "id": "one80",
+   "city": "berlin",
+   "name": "ONE80° Hostels Berlin (nu Generator Berlin Alexanderplatz)",
+   "key": "g187323-d2630023",
+   "note": "Samme adresse: Otto-Braun-Str. 65",
+   "type": "Hostel",
+   "lat": 52.523968,
+   "lon": 13.417953,
+   "rating": 3.9,
+   "reviews": 2156,
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d2630023-Reviews-Generator_Berlin_Alexanderplatz-Berlin.html",
+   "comps": [
+    {
+     "key": "g187323-d2205040",
+     "name": "Pangea People Hostel",
+     "type": "Hostel",
+     "lat": 52.526207,
+     "lon": 13.415413,
+     "rating": 3.7,
+     "reviews": 292,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d2205040-Reviews-Pangea_People_Hostel-Berlin.html",
+     "km": 0.3
+    },
+    {
+     "key": "g187323-d305995",
+     "name": "St Christopher's Inn Berlin - Alexanderplatz",
+     "type": "Hostel",
+     "lat": 52.526806,
+     "lon": 13.410781,
+     "rating": 4.2,
+     "reviews": 1115,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d305995-Reviews-St_Christopher_s_Inn_Berlin_Alexanderplatz-Berlin.html",
+     "km": 0.58
+    },
+    {
+     "key": "g187323-d1068439",
+     "name": "Singer109 Backpacker Apartment Hostel",
+     "type": "Hostel",
+     "lat": 52.516705,
+     "lon": 13.425579,
+     "rating": 4.2,
+     "reviews": 284,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d1068439-Reviews-Singer109_Backpacker_Apartment_Hostel-Berlin.html",
+     "km": 0.96
+    },
+    {
+     "key": "g187323-d234914",
+     "name": "The Circus Hostel",
+     "type": "Hostel",
+     "lat": 52.53016,
+     "lon": 13.401927,
+     "rating": 4.6,
+     "reviews": 1532,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d234914-Reviews-The_Circus_Hostel-Berlin.html",
+     "km": 1.28
+    },
+    {
+     "key": "g187323-d1151172",
+     "name": "Pfefferbett Hostel Berlin",
+     "type": "Hostel",
+     "lat": 52.53476,
+     "lon": 13.411168,
+     "rating": 4.3,
+     "reviews": 368,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d1151172-Reviews-Pfefferbett_Hostel_Berlin-Berlin.html",
+     "km": 1.28
+    },
+    {
+     "key": "g187323-d1741185",
+     "name": "Hotel Pension Reiter",
+     "type": "Hostel",
+     "lat": 52.51856,
+     "lon": 13.440171,
+     "rating": 3.1,
+     "reviews": 151,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d1741185-Reviews-Hotel_Pension_Reiter-Berlin.html",
+     "km": 1.62
+    },
+    {
+     "key": "g187323-d483216",
+     "name": "a&o Berlin Mitte",
+     "type": "Hostel",
+     "lat": 52.50886,
+     "lon": 13.423997,
+     "rating": 2.6,
+     "reviews": 1214,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d483216-Reviews-A_o_Berlin_Mitte-Berlin.html",
+     "km": 1.73
+    },
+    {
+     "key": "g187323-d234916",
+     "name": "Pegasus Hostel",
+     "type": "Hostel",
+     "lat": 52.516014,
+     "lon": 13.440117,
+     "rating": 3.3,
+     "reviews": 323,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d234916-Reviews-Pegasus_Hostel-Berlin.html",
+     "km": 1.74
+    }
+   ]
+  },
+  "mercure-kr": {
+   "id": "mercure-kr",
+   "city": "krefeld",
+   "name": "Mercure Tagungs- & Landhotel Krefeld",
+   "key": "g187378-d260366",
+   "lat": 51.38407,
+   "lon": 6.605649,
+   "rating": 3.7,
+   "reviews": 376,
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d260366-Reviews-Mercure_Tagungs_Landhotel_Krefeld-Krefeld_North_Rhine_Westphalia.html",
+   "comps": [
+    {
+     "key": "g187378-d1460177",
+     "name": "Hotel Benger",
+     "type": "Hotel",
+     "lat": 51.347607,
+     "lon": 6.618332,
+     "rating": 3.9,
+     "reviews": 34,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d1460177-Reviews-Hotel_Benger-Krefeld_North_Rhine_Westphalia.html",
+     "km": 4.15
+    },
+    {
+     "key": "g187378-d228296",
+     "name": "Hotel Krefelder Hof",
+     "type": "Hotel",
+     "lat": 51.33807,
+     "lon": 6.589107,
+     "rating": 3.8,
+     "reviews": 466,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d228296-Reviews-Hotel_Krefelder_Hof-Krefeld_North_Rhine_Westphalia.html",
+     "km": 5.24
+    },
+    {
+     "key": "g187378-d233986",
+     "name": "Garden Hotel Krefeld",
+     "type": "Hotel",
+     "lat": 51.335743,
+     "lon": 6.598687,
+     "rating": 3.4,
+     "reviews": 30,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d233986-Reviews-Garden_Hotel_Krefeld-Krefeld_North_Rhine_Westphalia.html",
+     "km": 5.4
+    },
+    {
+     "key": "g187378-d507599",
+     "name": "Hotel Celina Niederrheinischer Hof",
+     "type": "Hotel",
+     "lat": 51.350086,
+     "lon": 6.539683,
+     "rating": 3,
+     "reviews": 47,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d507599-Reviews-Hotel_Celina_Niederrheinischer_Hof-Krefeld_North_Rhine_Westphalia.html",
+     "km": 5.94
+    },
+    {
+     "key": "g187378-d12114031",
+     "name": "B&B Hotel Krefeld",
+     "type": "Hotel",
+     "lat": 51.328953,
+     "lon": 6.574458,
+     "rating": 3.6,
+     "reviews": 60,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d12114031-Reviews-B_B_Hotel_Krefeld-Krefeld_North_Rhine_Westphalia.html",
+     "km": 6.5
+    },
+    {
+     "key": "g187378-d300725",
+     "name": "Ibis Budget Krefeld Messe-Duesseldorf",
+     "type": "Hotel",
+     "lat": 51.327168,
+     "lon": 6.57232,
+     "rating": 3,
+     "reviews": 237,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d300725-Reviews-Ibis_Budget_Krefeld_Messe_Duesseldorf-Krefeld_North_Rhine_Westphalia.html",
+     "km": 6.74
+    },
+    {
+     "key": "g187378-d228320",
+     "name": "B&b Hotel Krefeld-süd",
+     "type": "Hotel",
+     "lat": 51.295418,
+     "lon": 6.556273,
+     "rating": 3.6,
+     "reviews": 314,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d228320-Reviews-B_b_Hotel_Krefeld_sud-Krefeld_North_Rhine_Westphalia.html",
+     "km": 10.44
+    },
+    {
+     "key": "g187378-d628727",
+     "name": "Hotel Am Park",
+     "type": "Hotel",
+     "lat": 51.266647,
+     "lon": 6.546956,
+     "rating": 2.5,
+     "reviews": 49,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187378-d628727-Reviews-Hotel_Am_Park-Krefeld_North_Rhine_Westphalia.html",
+     "km": 13.68
+    }
+   ]
+  }
+ }
+}

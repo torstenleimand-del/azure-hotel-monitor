@@ -1,0 +1,34 @@
+name: Opdater hotelpriser
+on:
+  schedule:
+    - cron: '17 5 * * *'      # dagligt kl. ca. 06:17 dansk vintertid
+    - cron: '41 3 1 * *'      # 1. i måneden: genberegn konkurrentsæt
+  workflow_dispatch:
+    inputs:
+      rebuild_compset:
+        description: 'Genberegn konkurrentsæt'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: { group: update, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Konkurrentsæt
+        if: github.event.schedule == '41 3 1 * *' || inputs.rebuild_compset
+        run: node scripts/build-compset.mjs
+      - name: Hent priser
+        run: node scripts/fetch.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Priser $(date -u +%F)"
+          git push

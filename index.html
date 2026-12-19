@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Azure-hoteller · prisovervågning</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1b1f24;--mute:#6a737d;--line:#e3e6ea;--over:#c0392b;--under:#1e7f4f;--par:#6a737d;--acc:#2f5fd0;--comp:#9aa4b1}
+@media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1e24;--ink:#e8eaed;--mute:#9aa3ad;--line:#2a3038;--over:#ff6b5b;--under:#4cc38a;--acc:#7aa2ff;--comp:#5d6775}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:20px 16px 8px;max-width:1100px;margin:auto}h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mute);font-size:13px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar>div{max-width:1100px;margin:auto;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);color:var(--ink);padding:7px 11px;font:inherit;font-size:13px;cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff}
+main{max-width:1100px;margin:auto;padding:8px 16px 40px}
+h2{font-size:17px;margin:22px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.card h3{font-size:15px;margin:0 0 2px}.note{color:var(--mute);font-size:12px;margin-bottom:10px}
+.row{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
+.kpi .v{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums}.kpi .l{font-size:12px;color:var(--mute)}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;color:#fff}
+.b-over{background:var(--over)}.b-under{background:var(--under)}.b-par{background:var(--par)}.b-na{background:var(--comp)}
+.meta{font-size:13px;color:var(--mute);margin-top:8px}.meta b{color:var(--ink);font-weight:600}
+.cap{height:6px;border-radius:3px;background:var(--line);margin-top:4px;overflow:hidden}.cap>i{display:block;height:100%;background:var(--acc)}
+details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}td,th{padding:4px 2px;border-bottom:1px solid var(--line);text-align:left}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+svg.spark{width:100%;height:46px;margin-top:8px}
+.legend{font-size:11px;color:var(--mute)}.legend i{display:inline-block;width:10px;height:2px;vertical-align:middle;margin:0 4px 0 8px}
+footer{max-width:1100px;margin:auto;padding:0 16px 30px;color:var(--mute);font-size:12px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Azure-hoteller · prisovervågning</h1>
+  <div class="sub">Laveste pris for 1 nat, 2 voksne, sammenlignet med de nærmeste lignende hoteller. <span id="stamp"></span></div>
+</header>
+<div class="bar"><div>
+  <span class="sub">Ankomst om</span>
+  <div class="seg" id="offs"></div>
+</div></div>
+<main id="app">Indlæser …</main>
+<footer>
+  <p><b>Sådan læses siden.</b> <i>Over</i>/<i>under</i>: hotellets laveste pris mod medianen for konkurrenterne. Inden for ±5 % kaldes det <i>på niveau</i>.
+  <i>Ledig kapacitet</i> er en tilnærmelse: den viser hvor mange af konkurrenterne der stadig sælger værelser på datoen via bookingsiderne. Det er ikke hotellernes egen belægningsprocent.
+  Hvis et hotel ikke har nogen priser på nogen dato, vises det som <i>ingen prisdata</i> og ikke som udsolgt.</p>
+  <p>Kilde: Xotelo (priser fra TripAdvisors bookingpartnere). Data opdateres dagligt af GitHub Actions. Hotelliste: Property Week, 2015.</p>
+</footer>
+<script>
+const $=s=>document.querySelector(s), fmt=n=>n==null?'–':Math.round(n).toLocaleString('da-DK')+' €';
+const med=a=>{const s=a.filter(x=>x>0).sort((x,y)=>x-y),m=s.length>>1;return s.length?(s.length%2?s[m]:(s[m-1]+s[m])/2):null};
+const CITY={hamburg:'Hamburg',berlin:'Berlin',mainz:'Mainz',krefeld:'Krefeld'};
+let D, off;
+Promise.all(['compset','latest','history'].map(f=>fetch(`data/${f}.json?`+Date.now()).then(r=>r.json()))).then(([c,l,h])=>{
+  D={c,l,h}; off=String(l.offsets.includes(14)?14:l.offsets[0]);
+  $('#stamp').textContent='Senest opdateret '+new Date(l.fetched).toLocaleString('da-DK',{dateStyle:'medium',timeStyle:'short'})+'.';
+  $('#offs').innerHTML=l.offsets.map(o=>`<button data-o="${o}">${o===1?'i morgen':o+' dage'}</button>`).join('');
+  $('#offs').onclick=e=>{if(e.target.dataset.o){off=e.target.dataset.o;render()}};
+  render();
+}).catch(e=>$('#app').textContent='Kunne ikke indlæse data: '+e);
+
+const hasAny=k=>{const p=D.l.prices[k];return p&&Object.values(p).some(x=>x)};
+function priceOf(k){const p=D.l.prices[k];return p?p[off]:undefined}
+
+function render(){
+  document.querySelectorAll('#offs button').forEach(b=>b.classList.toggle('on',b.dataset.o===off));
+  const ci=new Date(D.l.date);ci.setDate(ci.getDate()+ +off);
+  const byCity={};Object.values(D.c.hotels).forEach(h=>(byCity[h.city]||=[]).push(h));
+  $('#app').innerHTML=`<div class="sub">Ankomst ${ci.toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</div>`+
+    Object.entries(byCity).map(([c,hs])=>`<h2>${CITY[c]||c}</h2><div class="grid">${hs.map(card).join('')}</div>`).join('');
+}
+
+function card(h){
+  const own=h.key?priceOf(h.key):undefined, ownP=own?own[0]:null;
+  const comps=h.comps.map(c=>({...c,p:priceOf(c.key),any:hasAny(c.key)}));
+  const withData=comps.filter(c=>c.any), avail=withData.filter(c=>c.p);
+  const cm=med(avail.map(c=>c.p[0]));
+  let badge='<span class="badge b-na">ingen sammenligning</span>', idx=null;
+  if(ownP&&cm){idx=ownP/cm*100;const d=idx-100;
+    badge=d>5?`<span class="badge b-over">Over marked +${d.toFixed(0)} %</span>`:d<-5?`<span class="badge b-under">Under marked ${d.toFixed(0)} %</span>`:`<span class="badge b-par">På niveau (${d>=0?'+':''}${d.toFixed(0)} %)</span>`}
+  let ownStatus=!h.key?'Ingen aktuel prisside':!hasAny(h.key)?'Ingen prisdata fra bookingsider':ownP?`Ledige værelser (${own[2]} udbydere)`:'<b style="color:var(--over)">Ingen pris på datoen</b> (kan være udsolgt)';
+  // Trend vs. egen 30-dages snit for samme ankomst-offset
+  const hist=Object.entries(D.h).sort(([a],[b])=>a<b?-1:1);
+  const own30=hist.slice(-31,-1).map(([,v])=>v[h.key]?.[off]).filter(x=>x>0);
+  const avg30=own30.length?own30.reduce((a,b)=>a+b,0)/own30.length:null;
+  const trend=ownP&&avg30?`${ownP>=avg30?'+':''}${((ownP/avg30-1)*100).toFixed(0)} % mod eget 30-dages snit (${fmt(avg30)})`:'Trend kommer når der er flere dages historik';
+  const capPct=withData.length?avail.length/withData.length*100:null;
+  const series=hist.slice(-90).map(([d,v])=>({own:h.key?v[h.key]?.[off]||null:null,comp:med(h.comps.map(c=>v[c.key]?.[off]||0))}));
+  return `<div class="card">
+   <h3>${h.url?`<a href="${h.url}" target="_blank" rel="noopener">${h.name}</a>`:h.name}</h3>
+   <div class="note">${h.note||''}${h.rating?` · TripAdvisor ${h.rating} (${h.reviews})`:''}</div>
+   <div class="row">
+     <div class="kpi"><div class="v">${fmt(ownP)}</div><div class="l">Hotellet</div></div>
+     <div class="kpi"><div class="v" style="color:var(--mute)">${fmt(cm)}</div><div class="l">Median for ${avail.length} konkurrenter</div></div>
+     <div>${badge}</div>
+   </div>
+   <div class="meta">${ownStatus}<br>${trend}</div>
+   <div class="meta">Ledig kapacitet i området: <b>${capPct==null?'–':`${avail.length} af ${withData.length}`}</b> konkurrenter sælger stadig værelser
+     <div class="cap"><i style="width:${capPct||0}%"></i></div></div>
+   ${spark(series)}
+   <details><summary>Se konkurrenterne (${comps.length})</summary><table>
+    <tr><th>Hotel</th><th class="n">km</th><th class="n">Pris</th></tr>
+    ${comps.map(c=>`<tr><td><a href="${c.url}" target="_blank" rel="noopener">${c.name}</a></td><td class="n">${c.km}</td><td class="n">${c.p?fmt(c.p[0]):c.any?'udsolgt':'ingen data'}</td></tr>`).join('')}
+   </table></details></div>`;
+}
+
+function spark(s){
+  if(s.length<2)return '<div class="legend" style="margin-top:8px">Graf over prisudviklingen vises når der er data for 2+ dage.</div>';
+  const vals=s.flatMap(x=>[x.own,x.comp]).filter(x=>x>0),lo=Math.min(...vals),hi=Math.max(...vals),W=300,H=40;
+  const X=i=>i/(s.length-1)*W,Y=v=>H-2-(v-lo)/((hi-lo)||1)*(H-4);
+  const path=k=>{let d='',pen=false;s.forEach((p,i)=>{if(p[k]>0){d+=(pen?'L':'M')+X(i)+','+Y(p[k]);pen=true}else pen=false});return d};
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+   <path d="${path('comp')}" fill="none" stroke="var(--comp)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+   <path d="${path('own')}" fill="none" stroke="var(--acc)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+   <div class="legend">Seneste ${s.length} dage:<i style="background:var(--acc)"></i>hotellet<i style="background:var(--comp)"></i>konkurrentmedian</div>`;
+}
+</script>
+</body>
+</html>

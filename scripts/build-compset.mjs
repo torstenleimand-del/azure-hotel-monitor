@@ -29,15 +29,18 @@ for (const t of TRACKED) {
   const self = t.key ? list.find(h => h.key === t.key) : null;
   const pos = self ? { lat: self.lat, lon: self.lon } : { lat: t.lat, lon: t.lon };
   if (!pos.lat) { console.warn('Ingen position for', t.id); continue; }
-  const type = t.type || 'Hotel';
+  const type = t.type || self?.type || 'Hotel';
   const radius = list.length < 300 ? COMPSET.radiusKmSmallCity : COMPSET.radiusKm;
-  const comps = list
-    .filter(h => !trackedKeys.has(h.key) && h.type === type && h.reviews >= (list.length < 300 ? COMPSET.minReviewsSmallCity : COMPSET.minReviews))
+  const minRev = list.length < 300 ? COMPSET.minReviewsSmallCity : COMPSET.minReviews;
+  const near = list
+    .filter(h => !trackedKeys.has(h.key) && h.reviews >= minRev)
     .map(h => ({ ...h, km: +km(pos, h).toFixed(2) }))
     .filter(h => h.km <= radius)
-    .sort((a, b) => a.km - b.km)
-    .slice(0, COMPSET.size);
-  out.hotels[t.id] = { ...t, ...pos, rating: self?.rating ?? null, reviews: self?.reviews ?? null, url: self?.url ?? null, comps };
+    .sort((a, b) => a.km - b.km);
+  let comps = near.filter(h => h.type === type).slice(0, COMPSET.size);
+  // For få af samme type (fx lejligheder): fyld op med nærmeste andre steder
+  if (comps.length < 4) comps = [...comps, ...near.filter(h => h.type !== type)].slice(0, COMPSET.size);
+  out.hotels[t.id] = { ...t, cityName: CITIES[t.city].name, ...pos, rating: self?.rating ?? null, reviews: self?.reviews ?? null, url: self?.url ?? null, comps };
   console.log(t.id, '→', comps.length, 'konkurrenter');
 }
 await writeFile(new URL('../data/compset.json', import.meta.url), JSON.stringify(out, null, 1));

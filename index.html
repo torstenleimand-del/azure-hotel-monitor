@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Azure-hoteller · prisovervågning</title>
+<title>Hotel-prisovervågning</title>
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--ink:#1b1f24;--mute:#6a737d;--line:#e3e6ea;--over:#c0392b;--under:#1e7f4f;--par:#6a737d;--acc:#2f5fd0;--comp:#9aa4b1}
 @media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1e24;--ink:#e8eaed;--mute:#9aa3ad;--line:#2a3038;--over:#ff6b5b;--under:#4cc38a;--acc:#7aa2ff;--comp:#5d6775}}
@@ -37,7 +37,7 @@ a{color:var(--acc)}
 </head>
 <body>
 <header>
-  <h1>Azure-hoteller · prisovervågning</h1>
+  <h1>Hotel-prisovervågning</h1>
   <div class="sub">Laveste pris for 1 nat, 2 voksne, sammenlignet med de nærmeste lignende hoteller. <span id="stamp"></span></div>
 </header>
 <div class="bar"><div>
@@ -49,12 +49,11 @@ a{color:var(--acc)}
   <p><b>Sådan læses siden.</b> <i>Over</i>/<i>under</i>: hotellets laveste pris mod medianen for konkurrenterne. Inden for ±5 % kaldes det <i>på niveau</i>.
   <i>Ledig kapacitet</i> er en tilnærmelse: den viser hvor mange af konkurrenterne der stadig sælger værelser på datoen via bookingsiderne. Det er ikke hotellernes egen belægningsprocent.
   Hvis et hotel ikke har nogen priser på nogen dato, vises det som <i>ingen prisdata</i> og ikke som udsolgt.</p>
-  <p>Kilde: Xotelo (priser fra TripAdvisors bookingpartnere). Data opdateres dagligt af GitHub Actions. Hotelliste: Property Week, 2015.</p>
+  <p>Kilde: Xotelo (priser fra TripAdvisors bookingpartnere). Data opdateres dagligt af GitHub Actions.</p>
 </footer>
 <script>
 const $=s=>document.querySelector(s), fmt=n=>n==null?'–':Math.round(n).toLocaleString('da-DK')+' €';
 const med=a=>{const s=a.filter(x=>x>0).sort((x,y)=>x-y),m=s.length>>1;return s.length?(s.length%2?s[m]:(s[m-1]+s[m])/2):null};
-const CITY={hamburg:'Hamburg',berlin:'Berlin',mainz:'Mainz',krefeld:'Krefeld'};
 let D, off;
 Promise.all(['compset','latest','history'].map(f=>fetch(`data/${f}.json?`+Date.now()).then(r=>r.json()))).then(([c,l,h])=>{
   D={c,l,h}; off=String(l.offsets.includes(14)?14:l.offsets[0]);
@@ -72,7 +71,7 @@ function render(){
   const ci=new Date(D.l.date);ci.setDate(ci.getDate()+ +off);
   const byCity={};Object.values(D.c.hotels).forEach(h=>(byCity[h.city]||=[]).push(h));
   $('#app').innerHTML=`<div class="sub">Ankomst ${ci.toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</div>`+
-    Object.entries(byCity).map(([c,hs])=>`<h2>${CITY[c]||c}</h2><div class="grid">${hs.map(card).join('')}</div>`).join('');
+    Object.entries(byCity).map(([c,hs])=>`<h2>${hs[0].cityName||c}</h2><div class="grid">${hs.map(card).join('')}</div>`).join('');
 }
 
 function card(h){

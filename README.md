@@ -1,17 +1,19 @@
-# Azure-hoteller · prisovervågning
+# Hotel-prisovervågning
 
-En statisk GitHub Pages-side, som hver dag følger værelsespriserne på de hoteller, Azure har ejet, udviklet eller drevet (Property Week, 2015). Hvert hotel sammenlignes med de nærmeste hoteller af samme type.
+En statisk GitHub Pages-side, som hver dag følger værelsespriserne på nedenstående hoteller. Hvert hotel sammenlignes med de nærmeste steder af samme type.
 
-| Oprindeligt navn | Hvad der følges i dag |
-|---|---|
-| Radisson Blu Hotel, Hamburg | Samme |
-| Hotel Elb Residence, Hamburg | HI Hotel International Hamburg (samme adresse; der findes ingen OTA-priser lige nu) |
-| Hyatt Regency Mainz | Samme |
-| Hilton Mainz | Samme |
-| Hotel Indigo Berlin – Alexanderplatz | Ingen aktuel prisside; kun markedet omkring vises |
-| Holiday Inn Berlin Centre Alexanderplatz | Premier Inn Berlin Alexanderplatz (samme adresse) |
-| ONE80° Hostels Berlin | Generator Berlin Alexanderplatz (samme adresse, Otto-Braun-Str. 65) |
-| Mercure Hotel Krefeld | Mercure Tagungs- & Landhotel Krefeld |
+| Hotel | By | Bemærkning |
+|---|---|---|
+| Holiday Inn Manchester – City Centre | Manchester | Antaget, da der er flere Holiday Inn i Manchester |
+| Radisson Blu Hotel, East Midlands Airport | Castle Donington | |
+| Hyatt Regency Mainz | Mainz | |
+| Brunfels Hotel (Hyatt Unbound Collection) | Mainz | |
+| Radisson Blu Schwarzer Bock | Wiesbaden | |
+| Swissôtel Amsterdam | Amsterdam | |
+| Hotel International Hamburg | Hamburg | Ingen priser hos bookingsiderne lige nu, så kun markedet omkring vises |
+| Liberty Wharf Apartments | St Helier, Jersey | Sammenlignes med lejligheder og hoteller i nærheden |
+
+Alle priser er i EUR, så byerne kan sammenlignes direkte.
 
 ## Hvad siden viser
 - **Over/under marked**: hotellets laveste pris for 1 nat mod medianen for op til 8 nærliggende konkurrenter (±5 % = på niveau). Ankomst om 1, 7, 14, 30, 60 og 90 dage.

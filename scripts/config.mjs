@@ -1,29 +1,28 @@
-// Hoteller Azure har ejet, udviklet eller drevet (Property Week, 2015).
-// key = TripAdvisor-nøgle (bruges af Xotelo). Sæt key: null hvis hotellet ikke kan findes.
+// Hoteller der følges. key = TripAdvisor-nøgle (g…-d… fra hotellets TripAdvisor-URL), bruges af Xotelo.
 export const CITIES = {
-  hamburg: { name: 'Hamburg', location_key: 'g187331' },
-  berlin:  { name: 'Berlin',  location_key: 'g187323' },
-  mainz:   { name: 'Mainz',   location_key: 'g187393' },
-  krefeld: { name: 'Krefeld', location_key: 'g187378' },
+  manchester: { name: 'Manchester',                      location_key: 'g187069' },
+  eastmids:   { name: 'East Midlands (Castle Donington)', location_key: 'g499575' },
+  mainz:      { name: 'Mainz',                           location_key: 'g187393' },
+  wiesbaden:  { name: 'Wiesbaden',                       location_key: 'g187346' },
+  amsterdam:  { name: 'Amsterdam',                       location_key: 'g188590' },
+  hamburg:    { name: 'Hamburg',                         location_key: 'g187331' },
+  jersey:     { name: 'St Helier, Jersey',               location_key: 'g551613' },
 };
 
 export const TRACKED = [
-  { id: 'radisson-hh', city: 'hamburg', name: 'Radisson Blu Hotel, Hamburg', key: 'g187331-d201233',
-    note: 'Købt 2007, solgt til Invesco 2009, købt tilbage 2015' },
-  { id: 'elb-residence', city: 'hamburg', name: 'Hotel Elb Residence (nu HI Hotel International Hamburg)', key: 'g187331-d266703', lat: 53.5421, lon: 10.0279,
-    note: 'Samme adresse: Billwerder Neuer Deich 14' },
+  { id: 'hi-manchester', city: 'manchester', name: 'Holiday Inn Manchester – City Centre', key: 'g187069-d8625691',
+    note: 'Antaget: City Centre (Piccadilly). Ret nøglen hvis det er et andet Holiday Inn i Manchester' },
+  { id: 'radisson-ema', city: 'eastmids', name: 'Radisson Blu Hotel, East Midlands Airport', key: 'g499575-d2224374' },
   { id: 'hyatt-mz', city: 'mainz', name: 'Hyatt Regency Mainz', key: 'g187393-d199255' },
-  { id: 'hilton-mz', city: 'mainz', name: 'Hilton Mainz', key: 'g187393-d199253' },
-  { id: 'indigo-alex', city: 'berlin', name: 'Hotel Indigo Berlin – Alexanderplatz', key: null,
-    lat: 52.5208, lon: 13.4158, note: 'Bernhard-Weiß-Str. 5 – ingen aktuel prisside fundet; kun markedet omkring vises' },
-  { id: 'holidayinn-alex', city: 'berlin', name: 'Holiday Inn Centre Alexanderplatz (nu Premier Inn Berlin Alexanderplatz)', key: 'g187323-d3175711',
-    note: 'Samme adresse: Theanolte-Bähnisch-Str. 2' },
-  { id: 'one80', city: 'berlin', name: 'ONE80° Hostels Berlin (nu Generator Berlin Alexanderplatz)', key: 'g187323-d2630023',
-    note: 'Samme adresse: Otto-Braun-Str. 65', type: 'Hostel' },
-  { id: 'mercure-kr', city: 'krefeld', name: 'Mercure Tagungs- & Landhotel Krefeld', key: 'g187378-d260366' },
+  { id: 'brunfels-mz', city: 'mainz', name: 'Brunfels Hotel Mainz (Hyatt Unbound Collection)', key: 'g187393-d28043397' },
+  { id: 'radisson-wi', city: 'wiesbaden', name: 'Radisson Blu Schwarzer Bock Hotel, Wiesbaden', key: 'g187346-d192320' },
+  { id: 'swissotel-ams', city: 'amsterdam', name: 'Swissôtel Amsterdam', key: 'g188590-d232502' },
+  { id: 'international-hh', city: 'hamburg', name: 'Hotel International Hamburg', key: 'g187331-d266703',
+    lat: 53.5421, lon: 10.0279, note: 'Billwerder Neuer Deich 14' },
+  { id: 'liberty-wharf', city: 'jersey', name: 'Liberty Wharf Apartments', key: 'g551613-d1194542' },
 ];
 
-// Sammenligningssæt: nærmeste hoteller af samme type inden for RADIUS_KM.
+// Sammenligningssæt: nærmeste steder af samme type inden for radius (mindre byer: større radius, færre anmeldelser).
 export const COMPSET = { size: 8, radiusKm: 2.5, radiusKmSmallCity: 15, minReviews: 100, minReviewsSmallCity: 30 };
 
 // Ankomstdatoer (dage frem) for 1 overnatning.

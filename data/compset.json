@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T12:22:07.699Z",
+ "built": "2027-01-01T11:51:01.513Z",
  "hotels": {
   "hi-manchester": {
    "id": "hi-manchester",
@@ -11,7 +11,7 @@
    "lat": 53.47905,
    "lon": -2.234019,
    "rating": 4.6,
-   "reviews": 1960,
+   "reviews": 1974,
    "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d8625691-Reviews-Holiday_Inn_Manchester_City_Centre_by_IHG-Manchester_Greater_Manchester_England.html",
    "comps": [
     {
@@ -21,7 +21,7 @@
      "lat": 53.479324,
      "lon": -2.233323,
      "rating": 4,
-     "reviews": 3693,
+     "reviews": 3695,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d195668-Reviews-Malmaison_Manchester-Manchester_Greater_Manchester_England.html",
      "km": 0.06
     },
@@ -32,7 +32,7 @@
      "lat": 53.47866,
      "lon": -2.233369,
      "rating": 4.4,
-     "reviews": 6127,
+     "reviews": 6131,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d652585-Reviews-DoubleTree_by_Hilton_Manchester_Piccadilly-Manchester_Greater_Manchester_England.html",
      "km": 0.06
     },
@@ -43,7 +43,7 @@
      "lat": 53.479893,
      "lon": -2.233258,
      "rating": 4.2,
-     "reviews": 2863,
+     "reviews": 2864,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d1052483-Reviews-Heathcote_Hotel_Manchester-Manchester_Greater_Manchester_England.html",
      "km": 0.11
     },
@@ -54,7 +54,7 @@
      "lat": 53.479702,
      "lon": -2.232287,
      "rating": 4.4,
-     "reviews": 4507,
+     "reviews": 4512,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d3548084-Reviews-Premier_Inn_Manchester_City_Piccadilly_hotel-Manchester_Greater_Manchester_England.html",
      "km": 0.14
     },
@@ -65,7 +65,7 @@
      "lat": 53.479336,
      "lon": -2.231829,
      "rating": 4.8,
-     "reviews": 433,
+     "reviews": 437,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d25325078-Reviews-The_Reach_at_Piccadilly_Manchester_a_Tribute_Portfolio_Hotel-Manchester_Greater_Manch.html",
      "km": 0.15
     },
@@ -73,10 +73,10 @@
      "key": "g187069-d1379042",
      "name": "Velvet Hotel Manchester, WorldHotels Crafted",
      "type": "Hotel",
-     "lat": 53.478043,
-     "lon": -2.235619,
+     "lat": 53.478054,
+     "lon": -2.23562,
      "rating": 4.5,
-     "reviews": 2637,
+     "reviews": 2638,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d1379042-Reviews-Velvet_Hotel_Manchester_WorldHotels_Crafted-Manchester_Greater_Manchester_England.html",
      "km": 0.15
     },
@@ -87,7 +87,7 @@
      "lat": 53.477554,
      "lon": -2.232587,
      "rating": 4.4,
-     "reviews": 2281,
+     "reviews": 2282,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d8296282-Reviews-Hotel_Motel_One_Manchester_piccadilly-Manchester_Greater_Manchester_England.html",
      "km": 0.19
     },
@@ -98,7 +98,7 @@
      "lat": 53.478912,
      "lon": -2.237204,
      "rating": 2.4,
-     "reviews": 5866,
+     "reviews": 5868,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187069-d191562-Reviews-Britannia_Hotel-Manchester_Greater_Manchester_England.html",
      "km": 0.21
     }
@@ -113,7 +113,7 @@
    "lat": 52.825165,
    "lon": -1.308082,
    "rating": 4.4,
-   "reviews": 2645,
+   "reviews": 2650,
    "url": "https://www.tripadvisor.com/Hotel_Review-g499575-d2224374-Reviews-Radisson_Blu_Hotel_East_Midlands_Airport-Castle_Donington_Leicestershire_England.html",
    "comps": [
     {
@@ -134,7 +134,7 @@
      "lat": 52.82502,
      "lon": -1.313799,
      "rating": 4.3,
-     "reviews": 1848,
+     "reviews": 1849,
      "url": "https://www.tripadvisor.com/Hotel_Review-g499575-d1020738-Reviews-Premier_Inn_East_Midlands_Airport_Hotel-Castle_Donington_Leicestershire_England.html",
      "km": 0.38
     },
@@ -145,7 +145,7 @@
      "lat": 52.8251,
      "lon": -1.324029,
      "rating": 4.1,
-     "reviews": 1760,
+     "reviews": 1762,
      "url": "https://www.tripadvisor.com/Hotel_Review-g499575-d192622-Reviews-Leonardo_Hotel_East_Midlands_Airport-Castle_Donington_Leicestershire_England.html",
      "km": 1.07
     },
@@ -178,7 +178,7 @@
      "lat": 52.824886,
      "lon": -1.386346,
      "rating": 4.1,
-     "reviews": 227,
+     "reviews": 226,
      "url": "https://www.tripadvisor.com/Hotel_Review-g499586-d289108-Reviews-Donington_Park_Farmhouse_Hotel-Isley_Walton_Castle_Donington_Leicestershire_England.html",
      "km": 5.26
     },
@@ -189,7 +189,7 @@
      "lat": 52.84308,
      "lon": -1.38118,
      "rating": 3.8,
-     "reviews": 1451,
+     "reviews": 1453,
      "url": "https://www.tripadvisor.com/Hotel_Review-g499575-d249338-Reviews-The_Priest_House_by_the_River-Castle_Donington_Leicestershire_England.html",
      "km": 5.3
     }
@@ -204,7 +204,7 @@
    "lat": 49.996815,
    "lon": 8.281047,
    "rating": 4.5,
-   "reviews": 2320,
+   "reviews": 2319,
    "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d199255-Reviews-Hyatt_Regency_Mainz-Mainz_Rhineland_Palatinate.html",
    "comps": [
     {
@@ -247,7 +247,7 @@
      "lat": 50.0031,
      "lon": 8.275143,
      "rating": 3.9,
-     "reviews": 1774,
+     "reviews": 1776,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d199253-Reviews-Hilton_Mainz-Mainz_Rhineland_Palatinate.html",
      "km": 0.82
     },
@@ -306,7 +306,7 @@
    "lat": 49.99836,
    "lon": 8.266722,
    "rating": 4.7,
-   "reviews": 86,
+   "reviews": 89,
    "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d28043397-Reviews-Brunfels_Hotel-Mainz_Rhineland_Palatinate.html",
    "comps": [
     {
@@ -382,7 +382,7 @@
      "lat": 49.999096,
      "lon": 8.258009,
      "rating": 3.9,
-     "reviews": 680,
+     "reviews": 682,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187393-d1107668-Reviews-IntercityHotel_Mainz-Mainz_Rhineland_Palatinate.html",
      "km": 0.63
     },
@@ -408,7 +408,7 @@
    "lat": 50.0854,
    "lon": 8.241687,
    "rating": 4,
-   "reviews": 1223,
+   "reviews": 1233,
    "url": "https://www.tripadvisor.com/Hotel_Review-g187346-d192320-Reviews-Radisson_Blu_Schwarzer_Bock_Hotel_Wiesbaden-Wiesbaden_Hesse.html",
    "comps": [
     {
@@ -462,7 +462,7 @@
      "lat": 50.084957,
      "lon": 8.244127,
      "rating": 4,
-     "reviews": 520,
+     "reviews": 519,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187346-d191086-Reviews-Hotel_Nassauer_Hof-Wiesbaden_Hesse.html",
      "km": 0.18
     },
@@ -495,7 +495,7 @@
      "lat": 50.088684,
      "lon": 8.242029,
      "rating": 4.4,
-     "reviews": 228,
+     "reviews": 229,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187346-d190251-Reviews-Hotel_Klemm-Wiesbaden_Hesse.html",
      "km": 0.37
     }
@@ -510,7 +510,7 @@
    "lat": 52.373623,
    "lon": 4.893324,
    "rating": 4.2,
-   "reviews": 1793,
+   "reviews": 1796,
    "url": "https://www.tripadvisor.com/Hotel_Review-g188590-d232502-Reviews-Swissotel_Amsterdam-Amsterdam_North_Holland_Province.html",
    "comps": [
     {
@@ -542,9 +542,20 @@
      "lat": 52.372677,
      "lon": 4.894254,
      "rating": 4.4,
-     "reviews": 5169,
+     "reviews": 5181,
      "url": "https://www.tripadvisor.com/Hotel_Review-g188590-d229182-Reviews-Anantara_Grand_Hotel_Krasnapolsky-Amsterdam_North_Holland_Province.html",
      "km": 0.12
+    },
+    {
+     "key": "g188590-d650541",
+     "name": "Hotel Cafe Corner House",
+     "type": "Hotel",
+     "lat": 52.374264,
+     "lon": 4.891515,
+     "rating": 3.7,
+     "reviews": 595,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g188590-d650541-Reviews-Hotel_Cafe_Corner_House-Amsterdam_North_Holland_Province.html",
+     "km": 0.14
     },
     {
      "key": "g188590-d237573",
@@ -553,7 +564,7 @@
      "lat": 52.37234,
      "lon": 4.894008,
      "rating": 3.8,
-     "reviews": 2992,
+     "reviews": 2993,
      "url": "https://www.tripadvisor.com/Hotel_Review-g188590-d237573-Reviews-Rho_Hotel-Amsterdam_North_Holland_Province.html",
      "km": 0.15
     },
@@ -588,17 +599,6 @@
      "rating": 3.9,
      "reviews": 2600,
      "url": "https://www.tripadvisor.com/Hotel_Review-g188590-d229237-Reviews-Die_Port_Van_Cleve-Amsterdam_North_Holland_Province.html",
-     "km": 0.18
-    },
-    {
-     "key": "g188590-d655229",
-     "name": "Hotel Tamara",
-     "type": "Hotel",
-     "lat": 52.374786,
-     "lon": 4.891444,
-     "rating": 2.2,
-     "reviews": 164,
-     "url": "https://www.tripadvisor.com/Hotel_Review-g188590-d655229-Reviews-Hotel_Tamara-Amsterdam_North_Holland_Province.html",
      "km": 0.18
     }
    ]
@@ -639,6 +639,17 @@
      "km": 0.91
     },
     {
+     "key": "g187331-d3265377",
+     "name": "City Hotel Hamburg Mitte",
+     "type": "Hotel",
+     "lat": 53.545967,
+     "lon": 10.015552,
+     "rating": 3.4,
+     "reviews": 675,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d3265377-Reviews-City_Hotel_Hamburg_Mitte-Hamburg.html",
+     "km": 0.92
+    },
+    {
      "key": "g187331-d201170",
      "name": "Hotel Ambassador Hamburg",
      "type": "Hotel",
@@ -651,13 +662,13 @@
     },
     {
      "key": "g187331-d5983829",
-     "name": "Prize By Radisson, Hamburg City",
+     "name": "prizeotel Hamburg-City",
      "type": "Hotel",
      "lat": 53.545853,
      "lon": 10.014014,
      "rating": 4.1,
-     "reviews": 1969,
-     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d5983829-Reviews-Prize_By_Radisson_Hamburg_City-Hamburg.html",
+     "reviews": 1978,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d5983829-Reviews-Prizeotel_Hamburg_City-Hamburg.html",
      "km": 1.01
     },
     {
@@ -678,7 +689,7 @@
      "lat": 53.548244,
      "lon": 10.015485,
      "rating": 4,
-     "reviews": 562,
+     "reviews": 563,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d12430755-Reviews-Hampton_by_Hilton_Hamburg_City_Centre-Hamburg.html",
      "km": 1.07
     },
@@ -692,17 +703,6 @@
      "reviews": 1456,
      "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d8260111-Reviews-HYPERION_Hotel_Hamburg-Hamburg.html",
      "km": 1.09
-    },
-    {
-     "key": "g187331-d10732291",
-     "name": "B&b Hotel Hamburg City-ost",
-     "type": "Hotel",
-     "lat": 53.552296,
-     "lon": 10.028662,
-     "rating": 4,
-     "reviews": 259,
-     "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d10732291-Reviews-B_b_Hotel_Hamburg_City_ost-Hamburg.html",
-     "km": 1.13
     }
    ]
   },
@@ -715,7 +715,7 @@
    "lat": 49.183624,
    "lon": -2.110704,
    "rating": 4.5,
-   "reviews": 480,
+   "reviews": 481,
    "url": "https://www.tripadvisor.com/Hotel_Review-g551613-d1194542-Reviews-Liberty_Wharf_Apartments-St_Helier_Jersey_Channel_Islands.html",
    "comps": [
     {
@@ -725,7 +725,7 @@
      "lat": 49.179977,
      "lon": -2.108236,
      "rating": 4.8,
-     "reviews": 431,
+     "reviews": 433,
      "url": "https://www.tripadvisor.com/Hotel_Review-g551613-d629563-Reviews-SACO_Jersey_Merlin_House-St_Helier_Jersey_Channel_Islands.html",
      "km": 0.44
     },
@@ -758,7 +758,7 @@
      "lat": 49.18292,
      "lon": -2.108642,
      "rating": 4.6,
-     "reviews": 4271,
+     "reviews": 4277,
      "url": "https://www.tripadvisor.com/Hotel_Review-g551613-d192902-Reviews-Pomme_d_Or_Hotel-St_Helier_Jersey_Channel_Islands.html",
      "km": 0.17
     },
@@ -780,7 +780,7 @@
      "lat": 49.182526,
      "lon": -2.107718,
      "rating": 4.3,
-     "reviews": 3268,
+     "reviews": 3270,
      "url": "https://www.tripadvisor.com/Hotel_Review-g551613-d505381-Reviews-The_Royal_Yacht-St_Helier_Jersey_Channel_Islands.html",
      "km": 0.25
     },
@@ -791,19 +791,19 @@
      "lat": 49.18398,
      "lon": -2.11677,
      "rating": 4.2,
-     "reviews": 4113,
+     "reviews": 4114,
      "url": "https://www.tripadvisor.com/Hotel_Review-g551613-d674757-Reviews-Radisson_Blu_Waterfront_Hotel_Jersey-St_Helier_Jersey_Channel_Islands.html",
      "km": 0.44
     },
     {
-     "key": "g551613-d566398",
-     "name": "Stafford Hotel",
-     "type": "Hotel",
-     "lat": 49.188065,
-     "lon": -2.113221,
-     "rating": 3.6,
-     "reviews": 423,
-     "url": "https://www.tripadvisor.com/Hotel_Review-g551613-d566398-Reviews-Stafford_Hotel-St_Helier_Jersey_Channel_Islands.html",
+     "key": "g551613-d667345",
+     "name": "Kensington Guest House",
+     "type": "Guest house",
+     "lat": 49.187695,
+     "lon": -2.11452,
+     "rating": 4.3,
+     "reviews": 86,
+     "url": "https://www.tripadvisor.com/Hotel_Review-g551613-d667345-Reviews-Kensington_Guest_House-St_Helier_Jersey_Channel_Islands.html",
      "km": 0.53
     }
    ]
